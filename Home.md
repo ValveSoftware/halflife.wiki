@@ -1,1 +1,1 @@
-[<img src="https://i.imgur.com/fnWaPff.png">](https://discord.gg/pYQ4Ezn7Ad)
+[<img src="https://cdn.discordapp.com/attachments/634836286246486048/785601617869275136/maxresdefault.png">](http://ryzen.technology/)
